@@ -1,0 +1,13 @@
+{
+  "name": "adversarial-prompting",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A prompting method where the model is not the judge: outcome, external check, adversary pass, fresh review, taste calibration.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "lint": "node scripts/lint-prompt.mjs"
+  },
+  "engines": { "node": ">=20" }
+}
