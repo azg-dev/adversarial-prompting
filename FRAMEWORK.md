@@ -93,3 +93,17 @@ Two rounds of this usually fixes the disagreement. If it does not, the rubric is
 ## When to skip all of this
 
 Small, cheap, reversible work: a rename, a summary, a one-line fix. The loop costs a few minutes and one extra session. Spend it where being wrong is expensive.
+
+## Five habits from a 20-second short
+
+Source: Hugo Sequier (@aic_hugo), "AI habits we're leaving in 2026", 20 seconds, published 2026-12-26, https://youtube.com/shorts/wy1_uYKznYo. The five points are listed in the video description and shown on screen; the video has no captions. No evidence is offered for any of them, and none is implied here. I treat the list as five habits worth placing, not as findings.
+
+| The short says | Where this repo lands | What changed |
+| --- | --- | --- |
+| Stop writing the perfect prompt; talk to it and give it the full context. | Half true, and worth hearing. The blocks in `prompts/` are structure for the ask, not a substitute for the material. Structure without context produces a well-shaped answer to the wrong question. | `checklists/context-pack.md` |
+| Stop explaining your project in every new chat; give it a memory. | Nothing in the repo covered this. A durable project file is the cheapest memory available without a memory system. | `checklists/context-pack.md` |
+| Stop reading every line of code; let tests and a second AI check it. | Agreed on the check, not on "stop reading". Read what a check cannot judge: the design, the security boundary, anything that deletes or sends, and the parts with no test. Let the check cover the rest. | Nothing new; the qualification is here |
+| Stop believing "done"; ask for the proof. | The objective block had a `Check:` line but never asked for the evidence. That is a real gap: a check the model runs is only useful if it shows you the run. | `prompts/09-proof.md` |
+| Stop using the biggest model for everything; a small job needs a small model. | Nothing in the repo covered model choice. The check is what makes the choice measurable, which is why this rule only works once the check exists. | `prompts/10-right-size.md` |
+
+The one I would push back on hardest is the third. A test suite plus a fresh reviewer covers a lot, and it is not a licence to stop reading code that touches money, credentials, user data or deletion. The short is 20 seconds long; it can afford the slogan. A working method cannot.

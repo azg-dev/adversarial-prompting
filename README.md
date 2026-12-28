@@ -37,7 +37,7 @@ node scripts/lint-prompt.mjs prompts/*.md
 ## What's in here
 
 ```
-prompts/      copy-ready blocks, each with a when-to-use and a failure mode
+prompts/      eleven copy-ready blocks, each with a when-to-use and a failure mode
 checklists/   definition of done, fresh review brief, grading rubric
 examples/     before and after, including one review of local model runs
 scripts/      lint-prompt.mjs, the program that checks your prompt
@@ -55,7 +55,9 @@ FRAMEWORK.md  the method in full: the five moves, failure modes, anti-patterns
 
 The ideas are Felix Rieseberg's essay "How to be more ambitious: A tutorial for humans with models" (published 13 October 2026, https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/), plus the same material as a talk (https://youtu.be/WAgDpy3XecM) which adds the self-grading and taste-calibration framing.
 
-This repo is an operationalization, not a copy: the prompt blocks, the checklists, the loop order, the linter and its rules are mine. Where I add something the essay does not say, it is marked as mine in the text. Attribution to the essay is not an endorsement by its author.
+A second, much smaller source: Hugo Sequier's 20-second short "AI habits we're leaving in 2026" (published 2026-12-26, https://youtube.com/shorts/wy1_uYKznYo), which contributed the proof request, the right-sized model rule and the context pack. It offers no evidence for its five habits, and `FRAMEWORK.md` says where this repo disagrees with one of them.
+
+This repo is an operationalization, not a copy: the prompt blocks, the checklists, the loop order, the linter and its rules are mine. Where I add something a source does not say, it is marked as mine in the text. Attribution is not an endorsement by either author.
 
 ## License
 
